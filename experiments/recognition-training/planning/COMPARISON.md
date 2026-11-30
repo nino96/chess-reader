@@ -1,6 +1,8 @@
 # Bounded pretrained comparison: preparation for #24
 
-Status: preparation, not an executable training lock. Updated 2026-09-06.
+Status: historical preparation, not an executable training lock. The forward
+classifier path is superseded by the local ChessQ V6 candidate screen recorded in
+[ADR 0005](../../../docs/decisions/0005-browser-recognition.md#local-chessq-v6-candidate-screen).
 Tracks [#38](https://github.com/nino96/chess-reader/issues/38) and
 [PR #39](https://github.com/nino96/chess-reader/pull/39); the next executable
 experiment must be scoped separately under
@@ -10,8 +12,10 @@ files/corpus v1 remain unchanged. Physical iPad is deferred/unrun.
 
 The updated issue supersedes the prospective matched-scratch suggestion in the
 [frozen failure analysis](../v2/FAILURE_ANALYSIS.md): retain failed scratch
-controls; do not retrain them by default. This comparison tests practical
+controls; do not retrain them by default. This comparison records practical
 adaptation and pretrained alternatives, not an initialization-only causal claim.
+Preserve it as evidence; do not execute its MobileNet/FENShot-adaptation plan
+without a new issue-owned lock and a reason grounded in the ChessQ screen.
 
 ## Arms and ordering
 

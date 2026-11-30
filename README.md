@@ -102,6 +102,13 @@ Issue #35 adds a separately identified localization candidate and an evaluation-
 PDF selection path. See the [comparison protocol and recommendation](docs/investigations/issue-35-comparison.md);
 ordinary production recognition remains the pinned upstream implementation.
 
+ChessQ V6 is the next noncommercial, local-only recognition candidate to screen.
+Its weights are not bundled, redistributed or used by production recognition;
+FENShot remains the default. The screen measures a cropped-board recognizer and
+does not substitute reviewed bounds for page localization or multiple-board
+detection. Private or copyrighted book pages are never uploaded to ChessQ's
+public service.
+
 ## Product boundaries
 
 - Modern Chromium, Firefox, and Safari, including iPadOS 17+

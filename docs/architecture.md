@@ -232,6 +232,12 @@ Use the MIT-licensed `scoriiu/fenshot` package rather than porting it to Kotlin.
 It combines page-level board detection, a roughly 1.3 MB ONNX tile classifier
 trained on book styles, orientation resolution, and per-square confidence.
 
+FENShot is the current and default `DiagramRecognizer` implementation. ChessQ V6
+may be evaluated locally under its noncommercial terms behind evaluation tooling,
+but is not a bundled or production implementation. It is a board recognizer, so
+candidate results on reviewed crops never replace a separate page-localizer,
+multiple-board detector or grid-refinement evaluation.
+
 Run recognition through ONNX Runtime Web in a dedicated worker. WebAssembly is
 the baseline because ONNX Runtime documents it across Chromium, Firefox, and
 Safari/iOS. WebGPU is an optional measured acceleration and never a requirement.

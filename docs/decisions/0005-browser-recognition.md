@@ -180,3 +180,19 @@ integration or affected product changes, not every research seed. Explicit
 issue-specific requirements must still be satisfied or explicitly amended.
 All model qualification, provenance, privacy, offline and physical-device
 requirements remain unchanged. #24 stays open and iPad testing remains unrun.
+
+## Local ChessQ V6 candidate screen (2026-11-30)
+
+The owner approved a noncommercial-only local screen of ChessQ V6. FENShot
+remains the production/default implementation; no production asset, dependency,
+threshold or browser contract changes here. ChessQ weights may not be bundled,
+redistributed or evaluated through its public upload service. Each selected
+artifact needs its own immutable provenance, license/notice, native and browser
+contract review before use.
+
+The screen compares the frozen candidate to unchanged FENShot on exact reviewed
+boards, loose crops and full pages. Exact-board results measure classification
+only; they do not credit a detector. Page localization, multi-board detection and
+grid refinement remain separately locked experiments with their own real-data
+metrics. A passing screen is evidence to consider an integration proposal, not
+production adoption or closure of #24.

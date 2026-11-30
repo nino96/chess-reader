@@ -222,6 +222,14 @@ For each model/runtime version, report:
 - peak worker memory where measurable; and
 - UI long tasks/jank while recognition runs.
 
+For an imported candidate, additionally record its immutable artifact identity,
+license and notice, local-only/redistribution status, preprocessing, orientation
+policy and the browser/native contract evidence. ChessQ V6 is a noncommercial
+local screen candidate: use only locally admitted artifacts and never its public
+upload service for book pages or private inputs. Exact reviewed board bounds may
+measure piece recognition, but must be reported as localization-untested; board
+detection retains its separate metrics and gate.
+
 Initial provisional usability gates on the reference iPad and Android device:
 
 - no false positive on the required negative corpus;
@@ -443,6 +451,13 @@ corpus accuracy, detection, confidence, latency and device gates remain required
 for #24; a candidate below them remains ineligible. The technical recommendation
 is STOP production adoption pending the bounded classifier/localizer research
 and device qualifications tracked in #24. Physical iPad remains deferred/unrun.
+
+The next bounded classifier lane is a local ChessQ V6 screen. It compares frozen
+candidate artifacts with unchanged FENShot on exact reviewed grids, loose crops,
+and original full pages (including negatives and multiple-board pages). The first
+scope reports only piece recognition; no result credits page detection. A passing
+screen remains noncommercial, evaluation-only and non-production until the
+existing provenance, integration, browser/runtime and device gates pass.
 
 ## Issue #38 isolated training evidence
 

@@ -108,6 +108,12 @@ evidence, or mark #42 complete at a downloader/training-pipeline milestone.
 The owner approved a new two-working-day acquisition/review, 4 GiB local data,
 30-minute aggregate GPU ceiling; freeze a new protocol and ledger before use.
 
+First run a bounded local, noncommercial ChessQ V6 comparison against unchanged
+FENShot. Keep exact-board recognition, loose-crop tolerance and full-page
+multi-board/negative behavior as separate scopes. This comparison neither closes
+#24 nor replaces the learned localizer/whole-board detector work: representative
+real data, detector metrics and an end-to-end lock remain required.
+
 1. Assign one issue to one agent/task.
 2. Ask it to read `README.md`, `docs/architecture.md`,
    `docs/platform-limitations.md`, `docs/evaluation.md`, all accepted ADRs, and
